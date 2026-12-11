@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee Shop</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+ 
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">
+                coffee shop<span>.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#menu">Menú</a>
+            </div>
+
+            <button class="cart-button" id="cart-button">
+                Mi orden (<span id="cart-count">0</span>)
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <p class="eyebrow">
+                A LITTLE CUP OF HAPPINESS
+            </p>
+
+            <h1>Coffee made<br>with love.</h1>
+
+            <p class="hero-description">
+                Un pequeño momento para disfrutar.
+                Elige tu bebida favorita y la prepararemos
+                especialmente para ti.
+            </p>
+
+            <a href="#menu" class="primary-button">
+                Ver nuestro menú
+            </a>
+
+        </section>
+
+        <section class="menu" id="menu">
+
+            <p class="eyebrow">MENU</p>
+
+            <h2>Encuentra tu favorito</h2>
+
+            <p class="section-description">
+                Bebidas preparadas con mucho cariño.
+            </p>
+
+            <div class="categories">
+
+                <article class="category">
+                    <span>☕</span>
+                    <h3>Hot Coffee</h3>
+                    <p>Cafés calientes</p>
+                </article>
+
+                <article class="category">
+                    <span>🧊</span>
+                    <h3>Iced Coffee</h3>
+                    <p>Cafés fríos</p>
+                </article>
+
+                <article class="category">
+                    <span>🍫</span>
+                    <h3>Hot Cocoa</h3>
+                    <p>Chocolates calientes</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <h3>coffee shop.</h3>
+
+        <p>Made with love, one cup at a time.</p>
+
+        <small>
+            © <span id="year"></span> Coffee Shop
+        </small>
+
+    </footer>
+
+</body>
+</html>

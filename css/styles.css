@@ -1,0 +1,247 @@
+
+/* Colores de nuestra cafetería */
+
+:root {
+    --cream: #FAF5ED;
+    --beige: #E5D4C1;
+    --caramel: #B79B80;
+    --coffee: #78563E;
+    --espresso: #39291F;
+    --white: #FFFFFF;
+}
+
+/* Estilos generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--espresso);
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+    font-family: Georgia, serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Navegación */
+
+.header {
+    border-bottom: 1px solid var(--beige);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--caramel);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.cart-button {
+    background: transparent;
+    border: 1px solid var(--coffee);
+    color: var(--coffee);
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+/* Portada */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--cream),
+        var(--beige)
+    );
+    min-height: 480px;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--coffee);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1.05;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 420px;
+    color: var(--coffee);
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    background: var(--coffee);
+    color: var(--white);
+    padding: 14px 30px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.primary-button:hover {
+    background: var(--espresso);
+}
+
+/* Menú */
+
+.menu {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 6%;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: normal;
+}
+
+.section-description {
+    color: var(--coffee);
+    margin-top: 10px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.category {
+    background: var(--white);
+    border: 1px solid var(--beige);
+    border-radius: 16px;
+    padding: 35px 20px;
+    transition: transform 0.2s;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+}
+
+.category span {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.category h3 {
+    font-size: 24px;
+}
+
+.category p {
+    color: var(--coffee);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Pie de página */
+
+.footer {
+    background: var(--espresso);
+    color: var(--cream);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer small {
+    opacity: 0.8;
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .cart-button {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 60px 20px;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        padding: 45px 6%;
+    }
+}
